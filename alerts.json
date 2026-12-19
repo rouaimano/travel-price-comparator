@@ -172,7 +172,7 @@
     "id": "alt-5978a05977",
     "mode": "land",
     "type": "schedule",
-    "carrier": "Renfe",
+    "carrier": "Alsa",
     "route": "ESP ⇄ موانئ/مطارات الرحلات",
     "title": "El gasoducto que une España y Argelia ya funciona al máximo: puede transportar más gas sin construir un solo kilómetro de tubería - Xataka",
     "summary": "El gasoducto que une España y Argelia ya funciona al máximo: puede transportar más gas sin construir un solo kilómetro de tubería &nbsp;&nbsp; Xataka",
@@ -193,6 +193,19 @@
     "updatedAt": "2026-12-19",
     "badgeText": "تغيّر موعد",
     "actionUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jX3RWSjhXallkcGV3bFhRcXFiaGxWOVVWdFRkVnFSbmR1SzBzbmgzaE9ISmRldG5rRElkalV3TGJkMGJzNy1hZWp3SHQ1aGxiQVhpeGZqRHh0Zw?oc=5"
+  },
+  {
+    "id": "alt-f6c53cde23",
+    "mode": "air",
+    "type": "promo",
+    "carrier": "Iberia",
+    "route": "MAD ⇄ ALG",
+    "title": "59€ Vuelos baratos desde Madrid a Argel (MAD - ALG) - KAYAK",
+    "summary": "59€ Vuelos baratos desde Madrid a Argel (MAD - ALG) &nbsp;&nbsp; KAYAK",
+    "validUntil": "2026-12-27",
+    "updatedAt": "2026-12-19",
+    "badgeText": "Promoción · تخفيض",
+    "actionUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdnZxMjdqUTJlUWFXbmVzYlBIb3c1enJHVG9odFIwQjVETU1VZDdYRkNBMEwwWGpNU0szcEs1MENsaVVfd2ZibnBLNFloR25rNGVhcEhheWpDZWVXS1Q2c2pwSVIyNjFIdTFhVVp2aDR4RFlScW55aTJqa0pUNG1raWdfdlNDaVktN3VDLVpHNkFvQU5NZS0tVV9GX1lTeXNicEdDNl9mVmhYWGlmNGxWX2M5TDhnN1ltaFJtaVJR?oc=5"
   },
   {
     "id": "alt-2026-001",
