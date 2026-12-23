@@ -31,9 +31,9 @@
     "type": "promo",
     "carrier": "Volotea",
     "route": "ESP ⇄ ALG / ORN",
-    "title": "25€ Vuelos baratos desde Valencia a Argel (VLC - ALG) - KAYAK",
-    "summary": "25€ Vuelos baratos desde Valencia a Argel (VLC - ALG) &nbsp;&nbsp; KAYAK",
-    "validUntil": "2026-12-24",
+    "title": "24€ Vuelos baratos desde Valencia a Argel (VLC - ALG) - KAYAK",
+    "summary": "24€ Vuelos baratos desde Valencia a Argel (VLC - ALG) &nbsp;&nbsp; KAYAK",
+    "validUntil": "2026-12-27",
     "updatedAt": "2026-12-23",
     "badgeText": "Promoción · تخفيض",
     "actionUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaHBIQ00yNy03R29YYUdqUjBkSHVNczlVS0VXaEJJb2dDRE4xeV9HaUZOWjVONHk4U243TG5rbDhIamU5Q1JIalNhZWlYelpzSXhycWFhdXhqSXBjNFctTEx2Mmhnc2VsbXQ4c2NXOVRxWUJnbGRUbldDdmE0MTVXWjduWnJoQWtTNFFzUzJHdDBtZU1XYTh0WjNB?oc=5"
@@ -232,6 +232,32 @@
     "updatedAt": "2026-12-23",
     "badgeText": "Promoción · تخفيض",
     "actionUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVFJadGR2SnBvZU1rV2RtT2ZHZjc4OVNaVEdJT21lVlVFT3BvMUJyb0lITTdwVEdydkV4VU1JQWtTaEVnUzlGVGNoMzdvNkpwYW9ETUt3aXJBX3FUNzdIbEdSd3VnWXNFc1F6bW9zVnpRLWJmZHpxY2NSNGhva25ndlM0UVBLMVBMQWhSVnpkVEwwSHdGN0o0eFZwV2ZyUVk?oc=5"
+  },
+  {
+    "id": "alt-40615fd31c",
+    "mode": "sea",
+    "type": "schedule",
+    "carrier": "Algérie Ferries",
+    "route": "ALC ⇄ ORN / ALG",
+    "title": "Le mauvais temps à Oran dévie deux traversées d’Alicante vers Alger - Mediaterranee",
+    "summary": "Le mauvais temps à Oran dévie deux traversées d’Alicante vers Alger &nbsp;&nbsp; Mediaterranee",
+    "validUntil": "2026-12-31",
+    "updatedAt": "2026-12-23",
+    "badgeText": "تغيّر موعد",
+    "actionUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa1psaUtZSFYxWWppRU9QZWtVV2hpNkVwYnhRQ0ZLa2dNd3YtZWxEWmFnc0xMcVpfU09BUko4cjZoRWRpd3RySi0ybDZGYnY5NmRVYmgtREllQm9Uc28yOWl0OXFWNmRaaFN1WmYxdHQ2M2s1STVxaGJ2UzdLRjY2alNybWladmRGTlR1aEVJVm5CMzdwVFJsdDhDZVptOHNwRkZxREc5M0JkQms?oc=5"
+  },
+  {
+    "id": "alt-9197357bd4",
+    "mode": "air",
+    "type": "promo",
+    "carrier": "Volotea",
+    "route": "ESP ⇄ ALG / ORN",
+    "title": "El vuelo Murcia-Argel no despega - Onda Regional de Murcia | ORM",
+    "summary": "El vuelo Murcia-Argel no despega &nbsp;&nbsp; Onda Regional de Murcia | ORM",
+    "validUntil": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "badgeText": "Promoción · تخفيض",
+    "actionUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mb2hjZGZOZTZPcE82WkJOaFhRMDV0cXBPUFc2TEQ0NDc3ay0zU3JrVlJmaEJEMU5mdk41NG1odkZPV1ZmMms1ZmVvcEdwWjFMQVJNYjk3Y1N6Rlc1bjYxS1lUTXdTUjZBeFZHZXRRVUhTa3c?oc=5"
   },
   {
     "id": "alt-ec2900a435",
