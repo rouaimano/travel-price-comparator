@@ -156,6 +156,45 @@
     "actionUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVFJadGR2SnBvZU1rV2RtT2ZHZjc4OVNaVEdJT21lVlVFT3BvMUJyb0lITTdwVEdydkV4VU1JQWtTaEVnUzlGVGNoMzdvNkpwYW9ETUt3aXJBX3FUNzdIbEdSd3VnWXNFc1F6bW9zVnpRLWJmZHpxY2NSNGhva25ndlM0UVBLMVBMQWhSVnpkVEwwSHdGN0o0eFZwV2ZyUVk?oc=5"
   },
   {
+    "id": "alt-4aa712aebe",
+    "mode": "sea",
+    "type": "schedule",
+    "carrier": "Baleària",
+    "route": "VLC / BCN / ALM ⇄ ALG / ORN / MOS / GHA",
+    "title": "Ferries a Argelia | Reserva Online Fácil y Segura - AFerry",
+    "summary": "Ferries a Argelia | Reserva Online Fácil y Segura &nbsp;&nbsp; AFerry",
+    "validUntil": "2026-12-27",
+    "updatedAt": "2026-12-24",
+    "badgeText": "تغيّر موعد",
+    "actionUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MZmM1YkRiUXBkeGhUSWRoQUVxVkJzQ1k3ZUZPV3o1b211RUhhM1J3VWoydnlGZzhJWVFaVFh4SHhfc0VLRUs1Vzl6Ymhwdw?oc=5"
+  },
+  {
+    "id": "alt-2d532441a3",
+    "mode": "air",
+    "type": "promo",
+    "carrier": "Volotea",
+    "route": "ESP ⇄ ALG / ORN",
+    "title": "Ofertas de vuelos desde solo 42,44 €, a Argel desde Aquitania - Volotea",
+    "summary": "Ofertas de vuelos desde solo 42,44 €, a Argel desde Aquitania &nbsp;&nbsp; Volotea",
+    "validUntil": "2027-01-02",
+    "updatedAt": "2026-12-24",
+    "badgeText": "Promoción · تخفيض",
+    "actionUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ORE5jOFZSQlZtUVNWS3ZZM3kwc0UzVEdKb24xYkJEMXFzLWF4cncxMm1Jcm1mc2hwTVh0VmMwT3l4YUxoUmN4Y3A0aXpuckNEWU9URXBiclU4eXNMY0tXd1JWTWxhN1VMTnloR1FKRnF5YXZzenJwWWx0SQ?oc=5"
+  },
+  {
+    "id": "alt-534ee2b63b",
+    "mode": "air",
+    "type": "promo",
+    "carrier": "Iberia",
+    "route": "MAD ⇄ ALG",
+    "title": "43€ Vuelos baratos de Argel a Madrid (ALG - MAD) - KAYAK",
+    "summary": "43€ Vuelos baratos de Argel a Madrid (ALG - MAD) &nbsp;&nbsp; KAYAK",
+    "validUntil": "2026-12-28",
+    "updatedAt": "2026-12-24",
+    "badgeText": "Promoción · تخفيض",
+    "actionUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRFRIV0pSYnJCZXYxZ2twamVzS1F2TVNfWVo1QW1MYkNDbklqanlGVTRZWUp1eFhlbFVxUkd5UmVmdGYzQV9YZVcwejdmMHRTcG14aE11T2NSR0ZIQV9nRmRVQnVRaGJDRERlcDJRVXdBNEMtUlhUMjhkMjRhV2dhRXY5LTJqWGx1VGpaYV8yNmI0cURzNFZGeHRfYzMyclhFU2NPOE5pbkNWSjVhbTA3UEdEQ0RDc0NWV1RFV3ZB?oc=5"
+  },
+  {
     "id": "alt-5e74e850c3",
     "mode": "air",
     "type": "promo",
@@ -180,19 +219,6 @@
     "updatedAt": "2026-12-23",
     "badgeText": "Promoción · تخفيض",
     "actionUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hMlA3UGhJQm1KUWR1U2dEWE51Y094Z0RPVHp4cWpfcFFSMjlsWEtvNHNqMU1xWjhEMmJFajVNZXZha1BTMEJTbjBlTzVPSUw2R3dRVHdhN1lCNFptX0ZUMjBrMmdKZ0JRZ2ROdzhTQTVicTBMNnc?oc=5"
-  },
-  {
-    "id": "alt-4aa712aebe",
-    "mode": "sea",
-    "type": "schedule",
-    "carrier": "Baleària",
-    "route": "VLC / BCN / ALM ⇄ ALG / ORN / MOS / GHA",
-    "title": "Ferries a Argelia | Reserva Online Fácil y Segura - AFerry",
-    "summary": "Ferries a Argelia | Reserva Online Fácil y Segura &nbsp;&nbsp; AFerry",
-    "validUntil": "2026-12-27",
-    "updatedAt": "2026-12-23",
-    "badgeText": "تغيّر موعد",
-    "actionUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MZmM1YkRiUXBkeGhUSWRoQUVxVkJzQ1k3ZUZPV3o1b211RUhhM1J3VWoydnlGZzhJWVFaVFh4SHhfc0VLRUs1Vzl6Ymhwdw?oc=5"
   },
   {
     "id": "alt-40615fd31c",
