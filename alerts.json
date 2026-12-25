@@ -234,6 +234,19 @@
     "actionUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oSDhjQTRMcHhKMkNNN0Q1ZkFfcjk4U2RtVVl4V2RGbTE5RDRSdmlNM0dscGZ4LTJ5aW01bnBPX2p1MUVlbjliM2ZTd2VmSUZRSDdLdFFQMzczTjlQTjdPMmRXYmk5QUNQelE?oc=5"
   },
   {
+    "id": "alt-6ad665e338",
+    "mode": "sea",
+    "type": "schedule",
+    "carrier": "Armas Trasmediterránea",
+    "route": "ALM ⇄ ORN / GHA",
+    "title": "Argelia - Infopuertos",
+    "summary": "Argelia &nbsp;&nbsp; Infopuertos",
+    "validUntil": "2027-01-03",
+    "updatedAt": "2026-12-25",
+    "badgeText": "تغيّر موعد",
+    "actionUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MSDBxWjdsaS14LXNUUlU3QVoxeURoNllUdXFtemEwT25udktibTg0dGxieFgwVUdQMUlqQ1ZLUk5mRUlKbFNlU2xYcEhqQnFCM2VpVlhn?oc=5"
+  },
+  {
     "id": "alt-aeb7e6dc7c",
     "mode": "air",
     "type": "promo",
