@@ -1,5 +1,18 @@
 [
   {
+    "id": "alt-d79ebc4934",
+    "mode": "sea",
+    "type": "schedule",
+    "carrier": "TSA Algérie",
+    "route": "",
+    "title": "Fret maritime : une nouvelle ligne entre l’Algérie et l’Espagne dès janvier 2027",
+    "summary": "Une nouvelle ligne maritime de transport de conteneurs entre l’Algérie et l’Espagne sera lancée en janvier 2027. Elle sera opérée par la compagnie turque Medkon Lines entre Alger et Valence, a annoncé l'armateur. La compagnie maritime turque Medkon lancera la ",
+    "validUntil": "2027-01-07",
+    "updatedAt": "2027-01-01",
+    "badgeText": "تغيّر موعد",
+    "actionUrl": "https://www.tsa-algerie.com/fret-maritime-une-nouvelle-ligne-entre-lalgerie-et-lespagne-des-janvier-2027/"
+  },
+  {
     "id": "alt-636440aea0",
     "mode": "sea",
     "type": "schedule",
@@ -37,19 +50,6 @@
     "updatedAt": "2026-12-31",
     "badgeText": "Promoción · تخفيض",
     "actionUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaHBIQ00yNy03R29YYUdqUjBkSHVNczlVS0VXaEJJb2dDRE4xeV9HaUZOWjVONHk4U243TG5rbDhIamU5Q1JIalNhZWlYelpzSXhycWFhdXhqSXBjNFctTEx2Mmhnc2VsbXQ4c2NXOVRxWUJnbGRUbldDdmE0MTVXWjduWnJoQWtTNFFzUzJHdDBtZU1XYTh0WjNB?oc=5"
-  },
-  {
-    "id": "alt-ee0a6e1cc4",
-    "mode": "air",
-    "type": "promo",
-    "carrier": "Volotea",
-    "route": "ESP ⇄ ALG / ORN",
-    "title": "La compañía Volotea retrasa el estreno de la ruta Murcia-Argel - PressReader",
-    "summary": "La compañía Volotea retrasa el estreno de la ruta Murcia-Argel &nbsp;&nbsp; PressReader",
-    "validUntil": "2026-12-31",
-    "updatedAt": "2026-12-31",
-    "badgeText": "Promoción · تخفيض",
-    "actionUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQM0J5dGdHcVlpbmt1Wm5KNkZfcnJLT0hMemwwTmlGMms3R3RCRy1jMFBHUFpPQjBZXzFQelhnekRxeUFKbHczLU9VT0RNWEktbDByQWRpTkJsUFlfZjFCZE1SdWs3eUFYVmFCV0J3bnV5VDY1TGJXUTJ5YjdEX09XaQ?oc=5"
   },
   {
     "id": "alt-f6c53cde23",
@@ -141,19 +141,6 @@
     "updatedAt": "2026-12-31",
     "badgeText": "Promoción · تخفيض",
     "actionUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QZjdVbTVXQU1MNVpEUi1GdDVrNXhzMzB2dzNSQ1cweEQxUFFURGE3elpEOWlIcFFHbnBSUjVVMzdJdFhRX2hQZjM0cHEzOGNJSlUwNjVoY09nMFNVZ1RUOXc0bzg2ZEJsSEpJcl9HbjZVUQ?oc=5"
-  },
-  {
-    "id": "alt-d79ebc4934",
-    "mode": "sea",
-    "type": "schedule",
-    "carrier": "TSA Algérie",
-    "route": "",
-    "title": "Fret maritime : une nouvelle ligne entre l’Algérie et l’Espagne dès janvier 2027",
-    "summary": "Une nouvelle ligne maritime de transport de conteneurs entre l’Algérie et l’Espagne sera lancée en janvier 2027. Elle sera opérée par la compagnie turque Medkon Lines entre Alger et Valence, a annoncé l'armateur. La compagnie maritime turque Medkon lancera la ",
-    "validUntil": "2027-01-07",
-    "updatedAt": "2026-12-31",
-    "badgeText": "تغيّر موعد",
-    "actionUrl": "https://www.tsa-algerie.com/fret-maritime-une-nouvelle-ligne-entre-lalgerie-et-lespagne-des-janvier-2027/"
   },
   {
     "id": "alt-2d532441a3",
@@ -258,32 +245,6 @@
     "updatedAt": "2026-12-25",
     "badgeText": "تغيّر موعد",
     "actionUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oSDhjQTRMcHhKMkNNN0Q1ZkFfcjk4U2RtVVl4V2RGbTE5RDRSdmlNM0dscGZ4LTJ5aW01bnBPX2p1MUVlbjliM2ZTd2VmSUZRSDdLdFFQMzczTjlQTjdPMmRXYmk5QUNQelE?oc=5"
-  },
-  {
-    "id": "alt-40615fd31c",
-    "mode": "sea",
-    "type": "schedule",
-    "carrier": "Algérie Ferries",
-    "route": "ALC ⇄ ORN / ALG",
-    "title": "Le mauvais temps à Oran dévie deux traversées d’Alicante vers Alger - Mediaterranee",
-    "summary": "Le mauvais temps à Oran dévie deux traversées d’Alicante vers Alger &nbsp;&nbsp; Mediaterranee",
-    "validUntil": "2026-12-31",
-    "updatedAt": "2026-12-23",
-    "badgeText": "تغيّر موعد",
-    "actionUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa1psaUtZSFYxWWppRU9QZWtVV2hpNkVwYnhRQ0ZLa2dNd3YtZWxEWmFnc0xMcVpfU09BUko4cjZoRWRpd3RySi0ybDZGYnY5NmRVYmgtREllQm9Uc28yOWl0OXFWNmRaaFN1WmYxdHQ2M2s1STVxaGJ2UzdLRjY2alNybWladmRGTlR1aEVJVm5CMzdwVFJsdDhDZVptOHNwRkZxREc5M0JkQms?oc=5"
-  },
-  {
-    "id": "alt-2026-001",
-    "mode": "air",
-    "type": "promo",
-    "carrier": "شركة طيران (عرض موسمي)",
-    "route": "ALC ⇄ ALG / ORN",
-    "title": "تخفيضات موسمية على تذاكر الذهاب والإياب",
-    "summary": "عروض أسعار مخفّضة لفترة محدودة على مسارات مختارة من أليكانتي نحو الجزائر ووهران. تخضع التذاكر الاقتصادية لتوفر المقاعد وشروط الأمتعة.",
-    "validUntil": "2026-12-31",
-    "updatedAt": "2026-12-18",
-    "badgeText": "Promoción · تخفيض",
-    "actionUrl": ""
   },
   {
     "id": "alt-2026-002",
