@@ -130,6 +130,19 @@
     "actionUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBudlBvZlNLbndOektlN3RXQ2NOdlJIT3QyWUJQalJtWVVyWEZKc2pLbG5nS2VORk9KSzZwXzg5MmctYkhwU1YzSVV4V09tNGhMM29ISHVWV052R0ZjYm9fVkhSU0pSX0NGYU9odHhPQ24yb2c?oc=5"
   },
   {
+    "id": "alt-ad7a771e2f",
+    "mode": "air",
+    "type": "promo",
+    "carrier": "Volotea",
+    "route": "ESP ⇄ ALG / ORN",
+    "title": "Ofertas de vuelos desde solo 34,94 €, desde Mallorca a Argel - Volotea",
+    "summary": "Ofertas de vuelos desde solo 34,94 €, desde Mallorca a Argel &nbsp;&nbsp; Volotea",
+    "validUntil": "2027-01-11",
+    "updatedAt": "2027-01-02",
+    "badgeText": "Promoción · تخفيض",
+    "actionUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PQWNOd1d4Nnd4RGZMV0NMSk1WNnIyOU01anFpb1FBNjkwVjJxbXpBN0pBaUl0UXZtTFlfeExBTjdpa3NfTTNFdVlyNTNlR1YzNE5aODRrTXptenU4MDcxR1YwV0YxMjJkMkUzMzhfZw?oc=5"
+  },
+  {
     "id": "alt-d79ebc4934",
     "mode": "sea",
     "type": "schedule",
@@ -167,19 +180,6 @@
     "updatedAt": "2027-01-01",
     "badgeText": "Promoción · تخفيض",
     "actionUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hY1VtbHFZZ3VmWkF6UlFEZjQzUE02MWEyLUxta0dyTnBvY1VzRF9qZ1lpa1pXX0RWc0NjUXd3anZaRzI5UHpRazZJM2xnLWVZNTE1Mw?oc=5"
-  },
-  {
-    "id": "alt-ad7a771e2f",
-    "mode": "air",
-    "type": "promo",
-    "carrier": "Volotea",
-    "route": "ESP ⇄ ALG / ORN",
-    "title": "Ofertas de vuelos desde solo 34,94 €, desde Mallorca a Argel - Volotea",
-    "summary": "Ofertas de vuelos desde solo 34,94 €, desde Mallorca a Argel &nbsp;&nbsp; Volotea",
-    "validUntil": "2027-01-11",
-    "updatedAt": "2027-01-01",
-    "badgeText": "Promoción · تخفيض",
-    "actionUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PQWNOd1d4Nnd4RGZMV0NMSk1WNnIyOU01anFpb1FBNjkwVjJxbXpBN0pBaUl0UXZtTFlfeExBTjdpa3NfTTNFdVlyNTNlR1YzNE5aODRrTXptenU4MDcxR1YwV0YxMjJkMkUzMzhfZw?oc=5"
   },
   {
     "id": "alt-2d532441a3",
